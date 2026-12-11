@@ -19,7 +19,7 @@ const SEO = ({
 }: SEOProps) => {
     useEffect(() => {
         // Update Document Title
-        const baseTitle = 'Demo Site';
+        const baseTitle = 'Wireframe Studio';
         if (title) {
             document.title = `${title} | ${baseTitle}`;
         }
